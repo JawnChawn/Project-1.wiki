@@ -37,7 +37,11 @@ UML Diagram:
 
 # Section E:
 
+An image of the committed file.
+
 ![image](https://github.com/JawnChawn/Project-1/assets/123527958/5b033cff-63e7-4e18-a18d-338c9d7c53e9)
+
+An image of the code tree.
 
 ![image](https://github.com/JawnChawn/Project-1/assets/123527958/a50ae350-111c-4db7-aacf-418252e0cff1)
 
