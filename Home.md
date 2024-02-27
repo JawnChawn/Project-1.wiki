@@ -35,7 +35,7 @@ UML Diagram:
 
 # Section D:
 
-
+[Section D_.docx](https://github.com/JawnChawn/Project-1/files/14413742/Section.D_.docx)
 
 # Section E:
 
