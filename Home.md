@@ -2,7 +2,7 @@ Section A:
  
  1) State of System:
 
-* ****`Working:`
+* `**Working:**`
 * The initialization of the two default address entries on start up.
 * Adding a new entry (First name, Last name, Street, City, State, Zip code, Email, Phone 
                 number).
