@@ -11,9 +11,9 @@ Section A:
 * Exiting the program.
 * Not ending the program as long as program isn't being explicitly told to.
 * Importing file and reading the file.
-     * Not Working:
-              * Transferring file into an object array (it does not become an object, but it reads the file 
-                fine).
+* **Not Working:**
+* Transferring file into an object array (it does not become an object, but it reads the file 
+  fine).
 
  2) List of Classes:
               - Arrays (Used to group array into an object for it to be easier to delete and add entries).
