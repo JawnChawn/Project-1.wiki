@@ -22,7 +22,9 @@ Section A:
 * File (Used to enter a text file for the program to read).
 
 Section B:
+
 JavaDoc:
+
 (file:///C:/Users/JawnC/IdeaProjects/New%20AddressApplication/Doc/address/data/AddressBook.html).html
 Section C:
 
