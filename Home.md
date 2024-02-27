@@ -22,9 +22,8 @@ Section A:
 * File (Used to enter a text file for the program to read).
 
 Section B:
-
-[JavaDoc](file:///C:/Users/JawnC/IdeaProjects/New%20AddressApplication/Doc/address/data/AddressBook.html)
-file:///C:/Users/JawnC/IdeaProjects/New%20AddressApplication/Doc/address/data/[AddressBook]:(file:///C:/Users/JawnC/IdeaProjects/New%20AddressApplication/Doc/address/data/AddressBook.html).html
+JavaDoc:
+(file:///C:/Users/JawnC/IdeaProjects/New%20AddressApplication/Doc/address/data/AddressBook.html).html
 Section C:
 
 ![image](https://github.com/JawnChawn/Project-1/assets/123527958/c3ffc899-5437-40de-8745-bf45c882f863)
