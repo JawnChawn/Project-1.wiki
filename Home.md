@@ -1,6 +1,6 @@
 Section A:
  
- 1) State of System:
+# 1) State of System:
 
 * **Working:**
 * The initialization of the two default address entries on start up.
