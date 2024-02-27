@@ -1,3 +1,5 @@
+Jonathan Chen
+
 # Section A:
  
 1) State of System:
