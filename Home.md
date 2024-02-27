@@ -24,6 +24,7 @@ Section A:
 Section B:
 
 Section C:
+![image](https://github.com/JawnChawn/Project-1/assets/123527958/c3ffc899-5437-40de-8745-bf45c882f863)
 
 Section D:
 
